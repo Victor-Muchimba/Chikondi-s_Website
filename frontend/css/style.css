@@ -2,7 +2,7 @@
   --primary-color: #1a1a1a;
   --secondary-color: #f5eee6;
   --accent-color: #c9a24d;
-  --text-color: #333;
+  --text-color: #111111;
   --white: #ffffff;
 }
 
@@ -12,8 +12,139 @@
   box-sizing: border-box;
 }
 body {
-  font-family:"Arial", sans-serif;
+  font-family:montserrat, sans-serif;
   color: var(--text-color);
   background-color: var(--white);
 
+  header {
+    width: 100%;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 60px;
+}
+
+
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 20vh;
+    padding: 10px 5px;
+}
+
+
+.hero-image img {
+    width: 420px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    font-size:60px;
+    line-height:1.1;
+    margin:20px 0;
+    font-family: "playfair display", serif;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    color:#666;
+    max-width:500px;
+}
+
+.tagline{
+    color:var(--accent-color);
+    font-weight:bold;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.hero-buttons{
+    margin-top:40px;
+}
+
+.primary-btn{
+    background:var(--accent-color);
+    color:white;
+    border:none;
+    padding:15px 35px;
+    cursor:pointer;
+    border-radius:40px;
+    margin-right:15px;
+
+    
+
+}
+.primary-btn:hover {
+    transform: translateY(-3px);
+}
+
+.secondary-btn:hover {
+    transform: translateY(-3px);
+}
+
+.primary-btn,
+.secondary-btn {
+    transition: 0.3s ease;
+}
+
+.secondary-btn{
+    background:white;
+    border:2px solid var(--accent-color);
+    padding:15px 35px;
+    border-radius:40px;
+    cursor:pointer;
+}
+
+.logo{
+    font-size: 30px;
+    font-weight:bold;
+    padding-right: 10px;
+    color:#c9a24d;
+    letter-spacing:2px;
+    font-family:"playfair display", serif;
+    
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--text-color);
+    font-weight:500;
+}
+.icons {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.icons i {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icons i:hover {
+    color: var(--accent-color);
+    transform: translateY(-2px);
+}
 }

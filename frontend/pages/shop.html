@@ -26,7 +26,7 @@
 <body>
   <div class="announcement-bar">
 
-    ✨ Free delivery on orders above K500 | New Luxury Collection Available ✨
+    ✨ Welcome all to our website beta launch.✨
 
 </div>
 
@@ -59,7 +59,9 @@
             <i class="fa-solid fa-magnifying-glass"></i>
             <i class="fa-regular fa-heart"></i>
             <i class="fa-regular fa-user"></i>
-            <i class="fa-solid fa-bag-shopping"></i>
+            <a href="cart.html">
+    <i class="fa-solid fa-bag-shopping"></i>
+</a>
         </div>
 
     </nav>
@@ -77,44 +79,73 @@
 </section>
 
 
-<section class="shop-section">
+<section class="shop-controls">
 
+    <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
 
-    <div class="shop-top">
+        <input 
+    type="text" 
+    id="search-input"
+    placeholder="Search luxury products..."
+        >
+    </div>
 
-        <div class="search-box">
+    <div class="sort-box">
 
-            <i class="fa-solid fa-magnifying-glass"></i>
+        <select id="sort-products">
 
-            <input type="text" placeholder="Search products...">
+            <option value="default">Sort By</option>
 
-        </div>
+            <option value="popular">Most Popular</option>
 
+            <option value="newest">Newest</option>
 
-        <select>
+            <option value="low-high">Price: Low → High</option>
 
-            <option>Sort By</option>
-            <option>Newest</option>
-            <option>Price Low - High</option>
-            <option>Price High - Low</option>
+            <option value="high-low">Price: High → Low</option>
 
         </select>
 
     </div>
 
+</section>
 
-    <div class="categories">
 
-        <button class="active">All</button>
-        <button>Makeup</button>
-        <button>Jewelry</button>
-        <button>Skincare</button>
-        <button>Accessories</button>
+<section class="shop-products">
+
+    <div id="product-container"
+         class="product-container">
 
     </div>
 
+</section>
+
+
+<section class="categories">
+
+<button class="category active" data-category="All">
+    All
+</button>
+
+<button class="category" data-category="Makeup">
+    Makeup
+</button>
+
+<button class="category" data-category="Jewelry">
+    Jewelry
+</button>
+
+<button class="category" data-category="Skincare">
+    Perfume
+</button>
+
+<button class="category" data-category="Bridal">
+    Bridal
+</button>
 
 </section>
+
 
 <section class="product-grid">
 
@@ -268,15 +299,7 @@ Add To Cart
 
 
 
-</section>
 
-<section class="shop-products">
-
-    <div class="product-container" id="product-container">
-
-    </div>
-
-</section>
 
 <script src="../js/shop.js"></script>
 

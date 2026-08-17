@@ -53,6 +53,10 @@ productContainer.innerHTML += `
 
 <div class="product-card">
 
+<div class="product-badge">
+    NEW
+</div>
+
 <img src="${product.image}">
 
 <h3>${product.name}</h3>
@@ -76,3 +80,65 @@ Add To Cart
 
 
 displayProducts(products);
+
+// SEARCH FUNCTION
+
+const searchInput = document.getElementById("search-input");
+
+
+searchInput.addEventListener("input", function(){
+
+    const searchValue = searchInput.value.toLowerCase();
+
+
+    const filteredProducts = products.filter(product => {
+
+        return product.name
+        .toLowerCase()
+        .includes(searchValue);
+
+    });
+
+
+    displayProducts(filteredProducts);
+
+});
+
+
+// CATEGORY FILTERING
+
+const categoryButtons = document.querySelectorAll(".category");
+
+
+categoryButtons.forEach(button => {
+
+
+    button.addEventListener("click", function(){
+
+
+        const selectedCategory = this.dataset.category;
+
+
+        if(selectedCategory === "All"){
+
+            displayProducts(products);
+
+        } else {
+
+
+            const filteredProducts = products.filter(product => {
+
+                return product.category === selectedCategory;
+
+            });
+
+
+            displayProducts(filteredProducts);
+
+        }
+
+
+    });
+
+
+});

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" data-root="../" data-page="shop">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop makeup, skincare, fragrance and jewelry | Lux &amp; Lush</title>
+<meta name="description" content="Browse Lux &amp; Lush makeup, skincare, fragrance, jewelry and beauty essentials. Filter by category, collection and price, then order on WhatsApp.">
+<meta name="theme-color" content="#FFFBF6">
+<link rel="canonical" href="https://luxandlush.example/pages/shop.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lux &amp; Lush">
+<meta property="og:title" content="Shop makeup, skincare, fragrance and jewelry | Lux &amp; Lush">
+<meta property="og:description" content="Browse Lux &amp; Lush makeup, skincare, fragrance, jewelry and beauty essentials. Filter by category, collection and price, then order on WhatsApp.">
+<meta property="og:url" content="https://luxandlush.example/pages/shop.html">
+<meta property="og:image" content="https://luxandlush.example/images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shop makeup, skincare, fragrance and jewelry | Lux &amp; Lush">
+<meta name="twitter:description" content="Browse Lux &amp; Lush makeup, skincare, fragrance, jewelry and beauty essentials. Filter by category, collection and price, then order on WhatsApp.">
+<meta name="twitter:image" content="https://luxandlush.example/images/og-cover.jpg">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&amp;family=Jost:wght@300..600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/commerce.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-top"></div>
+<main id="main" tabindex="-1">
+<noscript><div class="container section--tight"><p class="honest-note">This shop needs JavaScript to show products and your bag. Please turn JavaScript on, or message us on WhatsApp to order.</p></div></noscript>
+
+<section class="page-head">
+  <div class="container">
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../index.html">Home</a></li><li id="crumb-shop"><a href="shop.html">Shop</a></li><li id="crumb-current" aria-current="page" hidden></li></ol></nav>
+    <h1 id="shop-title">Shop</h1>
+    <p id="shop-blurb">Makeup, skincare, fragrance and jewelry, chosen with care.</p>
+  </div>
+</section>
+<div class="container shop-layout">
+  <aside class="filters" id="filters" aria-label="Filters" role="complementary">
+    <div class="filters-head"><h2>Filters</h2><button class="icon-btn" type="button" data-close aria-label="Close filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <form class="filters-body" id="filter-form" onsubmit="return false"></form>
+    <div class="filters-foot"><button class="btn btn--primary btn--block" type="button" data-close>Show results</button></div>
+  </aside>
+  <section aria-label="Products">
+    <div class="toolbar">
+      <p class="toolbar-count" id="result-count" role="status" aria-live="polite"></p>
+      <div class="toolbar-tools">
+        <button class="btn btn--sm filter-toggle" type="button" data-open="filters" aria-controls="filters" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>Filters</button>
+        <label class="visually-hidden" for="sort">Sort by</label>
+        <select class="select" id="sort">
+          <option value="featured">Featured</option><option value="bestsellers">Bestsellers</option><option value="newest">Newest</option>
+          <option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name">Name: A to Z</option>
+        </select>
+      </div>
+    </div>
+    <div class="active-filters" id="active-filters"></div>
+    <div class="pgrid pgrid--4" id="grid"></div>
+    <div class="no-results" id="no-results" hidden>
+      <h2 class="h3">Nothing matches just yet</h2>
+      <p id="no-results-text">Try removing a filter, or ask us. We can often source what you are looking for.</p>
+      <div class="row"><button class="btn btn--primary" type="button" id="reset-filters">Clear filters</button><a class="btn" id="no-results-wa" href="#" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+    </div>
+  </section>
+</div>
+
+</main>
+<div id="site-footer-slot"></div>
+<script src="../js/config.js"></script>
+<script src="../js/products.js"></script>
+<script src="../js/art.js"></script>
+<script src="../js/art-beauty.js"></script>
+<script src="../js/art-extras.js"></script>
+<script src="../js/store.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/layout.js"></script>
+<script src="../js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+/* =================================
+   LUX & LASH CART PAGE
+================================= */
+
+
+.cart-page {
+
+    background: #fff8f5;
+
+    min-height: 80vh;
+
+    padding: 80px 7% 100px;
+
+}
+
+
+
+/* CART HEADER */
+
+.cart-header {
+
+    text-align: center;
+
+    margin-bottom: 60px;
+
+}
+
+
+.cart-label {
+
+    color: #c59a55;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.cart-header h1 {
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 48px;
+
+    margin: 0 0 15px;
+
+    color: #222;
+
+}
+
+
+.cart-subtitle {
+
+    color: #777;
+
+    font-size: 16px;
+
+    margin: 0;
+
+}
+
+
+
+/* MAIN CART LAYOUT */
+
+.cart-layout {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 350px;
+
+    gap: 35px;
+
+    align-items: start;
+
+}
+
+
+
+/* CART PRODUCTS */
+
+.cart-products {
+
+    width: 100%;
+
+}
+
+
+#cart-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+}
+
+
+
+/* PRODUCT CARD */
+
+.cart-item {
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+
+}
+
+
+.cart-item img {
+
+    width: 130px;
+
+    height: 130px;
+
+    object-fit: cover;
+
+    border-radius: 14px;
+
+}
+
+
+.cart-item-info {
+
+    flex: 1;
+
+}
+
+
+.cart-item-info h3 {
+
+    font-size: 20px;
+
+    margin: 0 0 10px;
+
+    color: #222;
+
+}
+
+
+.cart-item-info p {
+
+    color: #c18b43;
+
+    font-weight: 600;
+
+    margin: 0 0 8px;
+
+}
+
+
+.cart-item-info span {
+
+    color: #777;
+
+    font-size: 14px;
+
+}
+
+
+
+/* ORDER SUMMARY */
+
+.cart-summary {
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 30px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+
+}
+
+
+.cart-summary h2 {
+
+    margin: 0 0 25px;
+
+    font-size: 24px;
+
+    color: #222;
+
+}
+
+
+.summary-line {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 18px;
+
+    font-size: 14px;
+
+    color: #666;
+
+}
+
+
+.summary-line span:last-child {
+
+    color: #222;
+
+    text-align: right;
+
+}
+
+
+.summary-divider {
+
+    height: 1px;
+
+    background: #eee;
+
+    margin: 25px 0;
+
+}
+
+
+.summary-total {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    margin-bottom: 25px;
+
+}
+
+
+#summary-total {
+
+    color: #c18b43;
+
+}
+
+
+
+/* CHECKOUT BUTTON */
+
+.checkout-btn {
+
+    width: 100%;
+
+    border: none;
+
+    background: #171717;
+
+    color: white;
+
+    padding: 16px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+.checkout-btn:hover {
+
+    background: #c18b43;
+
+    transform: translateY(-2px);
+
+}
+
+
+
+/* CONTINUE SHOPPING */
+
+.continue-shopping {
+
+    display: block;
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: #777;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+}
+
+
+.continue-shopping:hover {
+
+    color: #c18b43;
+
+}
+
+
+
+/* EMPTY CART */
+
+.empty-cart {
+
+    background: white;
+
+    padding: 60px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    color: #777;
+
+}
+
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .cart-page {
+
+        padding: 60px 20px;
+
+    }
+
+
+    .cart-header h1 {
+
+        font-size: 36px;
+
+    }
+
+
+    .cart-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .cart-item {
+
+        padding: 15px;
+
+    }
+
+
+    .cart-item img {
+
+        width: 100px;
+
+        height: 100px;
+
+    }
+
+}

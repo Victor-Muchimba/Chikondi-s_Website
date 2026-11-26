@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /pages/cart.html
+Disallow: /pages/checkout.html
+Disallow: /pages/wishlist.html
+
+# Replace luxandlush.example with your real domain (see README.md)
+Sitemap: https://luxandlush.example/sitemap.xml

@@ -1,0 +1,13 @@
+{
+  "name": "Lux & Lush",
+  "short_name": "Lux & Lush",
+  "description": "Luxury makeup, skincare, fragrance and jewelry. Order on WhatsApp.",
+  "start_url": "./index.html",
+  "display": "browser",
+  "background_color": "#FFFBF6",
+  "theme_color": "#FFFBF6",
+  "icons": [
+    { "src": "images/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "images/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

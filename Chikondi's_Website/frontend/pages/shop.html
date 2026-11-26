@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | Lux & Lash</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="../css/shop.css">
+
+</head>
+
+
+
+
+
+<body>
+  <div class="announcement-bar">
+
+    ✨ Welcome all to our website beta launch.✨
+
+</div>
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            Lux & Lash
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+
+            <li><a href="shop.html">Shop</a></li>
+
+            <li><a href="collections.html">Collections</a></li>
+
+            <li><a href="#">Makeup</a></li>
+
+            <li><a href="#">Jewelry</a></li>
+
+            <li><a href="#">New Arrivals</a></li>
+
+            <li><a href="#">About</a></li>
+
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="icons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-regular fa-user"></i>
+            <a href="cart.html">
+    <i class="fa-solid fa-bag-shopping"></i>
+</a>
+        </div>
+
+    </nav>
+</header>
+
+
+<section class="shop-hero">
+
+    <h1>Our Collection</h1>
+
+    <p>
+        Discover luxury makeup, jewelry and beauty essentials.
+    </p>
+
+</section>
+
+
+<section class="shop-controls">
+
+    <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input 
+    type="text" 
+    id="search-input"
+    placeholder="Search luxury products..."
+        >
+    </div>
+
+    <div class="sort-box">
+
+        <select id="sort-products">
+
+            <option value="default">Sort By</option>
+
+            <option value="popular">Most Popular</option>
+
+            <option value="newest">Newest</option>
+
+            <option value="low-high">Price: Low → High</option>
+
+            <option value="high-low">Price: High → Low</option>
+
+        </select>
+
+    </div>
+
+</section>
+
+
+<section class="shop-products">
+
+    <div id="product-container"
+         class="product-container">
+
+    </div>
+
+</section>
+
+
+<section class="categories">
+
+<button class="category active" data-category="All">
+    All
+</button>
+
+<button class="category" data-category="Makeup">
+    Makeup
+</button>
+
+<button class="category" data-category="Jewelry">
+    Jewelry
+</button>
+
+<button class="category" data-category="Skincare">
+    Perfume
+</button>
+
+<button class="category" data-category="Bridal">
+    Bridal
+</button>
+
+</section>
+
+
+<section class="product-grid">
+
+
+<div class="product-card">
+
+
+<div class="product-image">
+
+<img src="../images/products/lipstick.jpg" alt="Luxury Lipstick">
+
+<button class="wishlist">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+</div>
+
+
+<h3>Luxury Lipstick</h3>
+
+
+<div class="stars">
+★★★★★
+</div>
+
+
+<p class="price">
+K350
+</p>
+
+
+<button class="cart-btn">
+Add To Cart
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="product-card">
+
+
+<div class="product-image">
+
+<img src="../images/products/necklace.jpg" alt="Gold Necklace">
+
+<button class="wishlist">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+</div>
+
+
+<h3>Gold Necklace</h3>
+
+
+<div class="stars">
+★★★★★
+</div>
+
+
+<p class="price">
+K850
+</p>
+
+
+<button class="cart-btn">
+Add To Cart
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="product-card">
+
+
+<div class="product-image">
+
+<img src="../images/products/earrings.jpg" alt="Diamond Earrings">
+
+<button class="wishlist">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+</div>
+
+
+<h3>Diamond Earrings</h3>
+
+
+<div class="stars">
+★★★★★
+</div>
+
+
+<p class="price">
+K250
+</p>
+
+
+<button class="cart-btn">
+Add To Cart
+</button>
+
+
+</div>
+
+
+
+
+<div class="product-card">
+
+
+<div class="product-image">
+
+<img src="../images/products/perfume.jpg" alt="Luxury Perfume">
+
+<button class="wishlist">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+</div>
+
+
+<h3>Luxury Perfume</h3>
+
+
+<div class="stars">
+★★★★★
+</div>
+
+
+<p class="price">
+K950
+</p>
+
+
+<button class="cart-btn">
+Add To Cart
+</button>
+
+
+</div>
+
+
+
+
+
+<script src="../js/shop.js"></script>
+
+
+
+
+</body>
+
+
+
+
+
+
+
+</html>
